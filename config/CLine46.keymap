@@ -106,10 +106,10 @@ combos {
 
         MOUSE {
             bindings = <
-&kp LS(SINGLE_QUOTE)   &kp NUMBER_1   &kp NUMBER_2   &kp NUMBER_3   &kp NUMBER_0                 &kp SEMI           &kp SINGLE_QUOTE   &kp LG(LC(LEFT))  &kp LG(LC(RIGHT))   &kp LG(E)
-&kp LS(SEMI)           &kp NUMBER_4   &kp NUMBER_5   &kp NUMBER_6   &kp DOT                      &kp LS(NUMBER_6)   &kp LS(NUMBER_2)   &kp LBKT          &kp LS(INT1)        &kp LG(T)
-&kp MINUS              &kp NUMBER_7   &kp NUMBER_8   &kp NUMBER_9   &kp SLASH                    &kp LS(NUMBER_4)   &kp LS(NUMBER_7)   &kp LS(NUMBER_8)  &kp LS(NUMBER_9)    &trans
-                       &kp LCTRL      &kp LALT       &mt LSFT DEL   &kp RET           &kp BSPC   &none                                                   &kp RGUI
+&kp LS(SINGLE_QUOTE)   &kp NUMBER_1   &kp NUMBER_2   &kp NUMBER_3   &kp NUMBER_0                   &kp SEMI           &kp SINGLE_QUOTE   &kp LG(LC(LEFT))  &kp LG(LC(RIGHT))   &kp LG(E)
+&kp LS(SEMI)           &kp NUMBER_4   &kp NUMBER_5   &kp NUMBER_6   &kp DOT                        &kp LS(NUMBER_6)   &kp LS(NUMBER_2)   &kp LBKT          &kp LS(INT1)        &kp LG(T)
+&kp MINUS              &kp NUMBER_7   &kp NUMBER_8   &kp NUMBER_9   &kp SLASH                      &kp LS(NUMBER_4)   &kp LS(NUMBER_7)   &kp LS(NUMBER_8)  &kp LS(NUMBER_9)    &trans
+                       &kp LCTRL      &kp LALT       &kp DEL        &kp TAB      &kp ESC   &none  &none                                                    &kp RGUI
             >;
         };
 
@@ -128,7 +128,7 @@ combos {
             bindings = <
 &kp ESC  &kp F1     &kp F2     &kp F3     &kp F10                         &kp LG(I)          &kp LG(X)          &kp LS(LC(ESC))    &kp LA(TAB)   &kp LG(TAB)
 &kp TAB  &kp F4     &kp F5     &kp F6     &kp F11                         &kp LS(NUMBER_1)   &kp LS(NUMBER_3)   &kp LS(NUMBER_5)   &kp INT3      &kp LS(SLASH)
-&kp DEL  &kp F7     &kp F8     &kp F9     &kp F12                         &kp EQUAL          &kp LS(EQUAL)      &kp LS(RBKT)       &kp LS(HASH)  &trans
+&kp DEL  &kp F7     &kp F8     &kp F9     &kp F12                         &kp EQUAL          &kp LS(EQUAL)      &kp LS(RBKT)       &kp LS(LBKT)  &trans
          &kp LCTRL  &kp LALT   &kp LSFT   &kp SPACE   &none    &kp RSFT   &kp RET                                                  &kp RGUI
             >;
         };
