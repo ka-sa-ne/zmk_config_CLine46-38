@@ -57,7 +57,7 @@ combos {
 
     Esc {
            bindings = <&kp ESC>;
-           key-positions = <22 23>;
+           key-positions = <12 14>;
       };
 };
 
